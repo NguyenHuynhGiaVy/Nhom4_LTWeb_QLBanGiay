@@ -1,0 +1,117 @@
+﻿@{
+    ViewBag.Title = "Giới thiệu";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    .about-header {
+        background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1556906781-9a412961c28c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+        background-size: cover;
+        background-position: center;
+        color: white;
+        padding: 100px 0;
+        text-align: center;
+    }
+
+    .brand-orange {
+        color: #ff4500;
+    }
+
+    .bg-light-gray {
+        background-color: #f8f9fa;
+    }
+
+    .feature-icon {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        color: #ff4500;
+    }
+
+    .card-about {
+        border: none;
+        transition: transform 0.3s;
+    }
+
+        .card-about:hover {
+            transform: translateY(-10px);
+        }
+</style>
+
+<header class="about-header">
+    <div class="container">
+        <h1 class="display-4 fw-bold">NIKE STORE <span class="brand-orange">TEAM</span></h1>
+        <p class="lead">Đánh thức tiềm năng thể thao trong bạn</p>
+    </div>
+</header>
+
+<div class="container my-5">
+    <div class="row align-items-center mb-5">
+        <div class="col-md-6">
+            <h2 class="fw-bold mb-4">Câu Chuyện Của <span class="brand-orange">Chúng Tôi</span></h2>
+            <p class="text-muted">
+                Ra đời từ niềm đam mê mãnh liệt với những đôi giày, Nike Store không chỉ là một cửa hàng bán lẻ,
+                mà là nơi kết nối cộng đồng yêu sneaker và phong cách sống năng động.
+            </p>
+            <p class="text-muted">
+                Chúng tôi hiểu rằng một đôi giày tốt không chỉ giúp bạn di chuyển, mà còn là người bạn đồng hành
+                trên mọi nẻo đường, thể hiện cá tính và khát vọng chinh phục những đỉnh cao mới.
+            </p>
+        </div>
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Nike Shoe" class="img-fluid rounded shadow-lg">
+        </div>
+    </div>
+</div>
+
+<section class="bg-light-gray py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Giá Trị Cốt Lõi</h2>
+            <div class="mx-auto bg-dark" style="height: 3px; width: 60px;"></div>
+        </div>
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="card card-about p-4 h-100 shadow-sm">
+                    <i class="fas fa-certificate feature-icon"></i>
+                    <h5 class="fw-bold">Chất Lượng Thật</h5>
+                    <p class="text-muted small">Cam kết 100% sản phẩm chính hãng, được kiểm tra nghiêm ngặt trước khi đến tay khách hàng.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-about p-4 h-100 shadow-sm">
+                    <i class="fas fa-shipping-fast feature-icon"></i>
+                    <h5 class="fw-bold">Tận Tâm Phục Vụ</h5>
+                    <p class="text-muted small">Đội ngũ tư vấn am hiểu về size và dòng giày, hỗ trợ khách hàng tìm được đôi giày ưng ý nhất.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-about p-4 h-100 shadow-sm">
+                    <i class="fas fa-sync-alt feature-icon"></i>
+                    <h5 class="fw-bold">Đổi Trả Dễ Dàng</h5>
+                    <p class="text-muted small">Chính sách đổi trả linh hoạt trong vòng 7 ngày nếu không vừa size hoặc lỗi từ nhà sản xuất.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container my-5 text-center">
+    <div class="row">
+        <div class="col-6 col-md-3">
+            <h2 class="fw-bold brand-orange">10K+</h2>
+            <p class="text-muted">Khách hàng hài lòng</p>
+        </div>
+        <div class="col-6 col-md-3">
+            <h2 class="fw-bold brand-orange">500+</h2>
+            <p class="text-muted">Mẫu giày đa dạng</p>
+        </div>
+        <div class="col-6 col-md-3">
+            <h2 class="fw-bold brand-orange">05</h2>
+            <p class="text-muted">Chi nhánh toàn quốc</p>
+        </div>
+        <div class="col-6 col-md-3">
+            <h2 class="fw-bold brand-orange">24/7</h2>
+            <p class="text-muted">Hỗ trợ trực tuyến</p>
+        </div>
+    </div>
+</div>

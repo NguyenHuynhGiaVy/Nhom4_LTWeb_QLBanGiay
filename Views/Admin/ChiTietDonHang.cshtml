@@ -1,0 +1,59 @@
+﻿@model WebBanGiayMVC.Models.DonHang
+
+@{
+    ViewBag.Title = "Chi tiết đơn hàng";
+    ViewBag.PageTitle = "Chi tiết đơn hàng #" + Model.MaDH;
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h5>Thông tin khách hàng</h5>
+<ul>
+    <li><strong>Tên:</strong> @Model.TenKH</li>
+    <li><strong>SĐT:</strong> @Model.DienThoai</li>
+    <li><strong>Địa chỉ:</strong> @Model.DiaChi</li>
+</ul>
+
+<hr />
+
+<h5>Sản phẩm</h5>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>SP</th>
+            <th>Màu</th>
+            <th>Size</th>
+            <th>SL</th>
+            <th>Giá</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var ct in Model.ChiTietDonHang)
+        {
+            <tr>
+                <td>@ct.SanPham.TenSP</td>
+                <td>@ct.MauSac</td>
+                <td>@ct.KichCo</td>
+                <td>@ct.SoLuong</td>
+                <td>@ct.GiaBanLucDat.ToString("N0") đ</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<hr />
+
+<form method="post" action="@Url.Action("CapNhatTrangThai","Admin")">
+    <input type="hidden" name="id" value="@Model.MaDH" />
+
+    <label class="fw-bold">Cập nhật trạng thái</label>
+    <select name="trangThai" class="form-select w-25">
+        <option @(Model.TrangThai == "Chờ xác nhận" ? "selected" : "")>Chờ xác nhận</option>
+        <option @(Model.TrangThai == "Đang giao" ? "selected" : "")>Đang giao</option>
+        <option @(Model.TrangThai == "Hoàn thành" ? "selected" : "")>Hoàn thành</option>
+        <option @(Model.TrangThai == "Đã hủy" ? "selected" : "")>Đã hủy</option>
+    </select>
+
+    <button class="btn btn-success mt-3">
+        Cập nhật
+    </button>
+</form>

@@ -1,0 +1,661 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|c:\\users\\giavy\\desktop\\gia vy\\code c\u002B\u002B\\webbangiaymvc (1)\\webbangiaymvc\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\sanphams\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\sanphams\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\chitietdonhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\chitietdonhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\chitietnguoidung.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\chitietnguoidung.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\controllers\\sanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:controllers\\sanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\models\\sanphamdetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:models\\sanphamdetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\models\\admindashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:models\\admindashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\models\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:models\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\sanphams\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\sanphams\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\models\\sanpham.custom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:models\\sanpham.custom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\sanphams\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\sanphams\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\models\\ctgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:models\\ctgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\suasanphams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\suasanphams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\sanphams\\chonthanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\sanphams\\chonthanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\sanphams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\sanphams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\themkhuyenmai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\themkhuyenmai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\themsanphams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\themsanphams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\nguoidungs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\nguoidungs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\khuyenmais.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\khuyenmais.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\donhangs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\donhangs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\xoakhuyenmai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\xoakhuyenmai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\suakhuyenmai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\suakhuyenmai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\models\\khuyenmai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:models\\khuyenmai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\models\\danhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:models\\danhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\xoasanphams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\xoasanphams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\sanphams\\thanhcong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\sanphams\\thanhcong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\sanphams\\momoqr.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\sanphams\\momoqr.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\scripts\\details.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:scripts\\details.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\content\\thongbao.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5A91AE86-3ACC-4C1D-93EE-FE11D7017CD4}|WebBanGiayMVC.csproj|solutionrelative:content\\thongbao.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SanPhamsController.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Controllers\\SanPhamsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SanPhamsController.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Controllers\\SanPhamsController.cs",
+              "RelativeToolTip": "Controllers\\SanPhamsController.cs",
+              "ViewState": "AQIAALQAAAAAAAAAAAAhwLwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:35:28.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\Details.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\Details.cshtml",
+              "RelativeToolTip": "Views\\SanPhams\\Details.cshtml",
+              "ViewState": "AQIAAK4AAAAAAAAAAAAcwLwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T02:31:57.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SuaSanPhams.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\SuaSanPhams.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\SuaSanPhams.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\SuaSanPhams.cshtml",
+              "RelativeToolTip": "Views\\Admin\\SuaSanPhams.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAgAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T09:23:23.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:51:51.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\Cart.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\Cart.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\Cart.cshtml",
+              "RelativeToolTip": "Views\\SanPhams\\Cart.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T01:42:51.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAD8AAAD8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-20T13:08:12.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "KhuyenMais.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\KhuyenMais.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\KhuyenMais.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\KhuyenMais.cshtml",
+              "RelativeToolTip": "Views\\Admin\\KhuyenMais.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T17:21:28.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAK8BAAAAAAAAAAAAALsBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T09:59:53.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\DangNhap.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\DangNhap.cshtml",
+              "RelativeToolTip": "Views\\SanPhams\\DangNhap.cshtml",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAAAA8AAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T15:10:16.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DonHangs.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\DonHangs.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\DonHangs.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\DonHangs.cshtml",
+              "RelativeToolTip": "Views\\Admin\\DonHangs.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T16:49:03.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NguoiDungs.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\NguoiDungs.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\NguoiDungs.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\NguoiDungs.cshtml",
+              "RelativeToolTip": "Views\\Admin\\NguoiDungs.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T09:25:21.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SanPhamDetailVM.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\SanPhamDetailVM.cs",
+              "RelativeDocumentMoniker": "Models\\SanPhamDetailVM.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\SanPhamDetailVM.cs",
+              "RelativeToolTip": "Models\\SanPhamDetailVM.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAIwBYAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:15:07.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "NguoiDung.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\NguoiDung.cs",
+              "RelativeDocumentMoniker": "Models\\NguoiDung.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\NguoiDung.cs",
+              "RelativeToolTip": "Models\\NguoiDung.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T08:56:42.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChiTietNguoiDung.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\ChiTietNguoiDung.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ChiTietNguoiDung.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\ChiTietNguoiDung.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ChiTietNguoiDung.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T09:45:15.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\Index.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\Index.cshtml",
+              "RelativeToolTip": "Views\\SanPhams\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T12:41:03.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AQIAAIYAAAAAAAAAAAAAAIsAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T14:02:25.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SanPham.Custom.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\SanPham.Custom.cs",
+              "RelativeDocumentMoniker": "Models\\SanPham.Custom.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\SanPham.Custom.cs",
+              "RelativeToolTip": "Models\\SanPham.Custom.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T07:56:54.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "XoaKhuyenMai.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\XoaKhuyenMai.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\XoaKhuyenMai.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\XoaKhuyenMai.cshtml",
+              "RelativeToolTip": "Views\\Admin\\XoaKhuyenMai.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T04:14:18.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SuaKhuyenMai.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\SuaKhuyenMai.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\SuaKhuyenMai.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\SuaKhuyenMai.cshtml",
+              "RelativeToolTip": "Views\\Admin\\SuaKhuyenMai.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:26:46.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ThemKhuyenMai.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\ThemKhuyenMai.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ThemKhuyenMai.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\ThemKhuyenMai.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ThemKhuyenMai.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T17:28:15.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "KhuyenMai.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\KhuyenMai.cs",
+              "RelativeDocumentMoniker": "Models\\KhuyenMai.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\KhuyenMai.cs",
+              "RelativeToolTip": "Models\\KhuyenMai.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T17:14:29.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ThemSanPhams.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\ThemSanPhams.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ThemSanPhams.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\ThemSanPhams.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ThemSanPhams.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T04:50:06.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:31:58.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ChiTietDonHang.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\ChiTietDonHang.cs",
+              "RelativeDocumentMoniker": "Models\\ChiTietDonHang.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\ChiTietDonHang.cs",
+              "RelativeToolTip": "Models\\ChiTietDonHang.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T02:58:48.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DanhMuc.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\DanhMuc.cs",
+              "RelativeDocumentMoniker": "Models\\DanhMuc.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\DanhMuc.cs",
+              "RelativeToolTip": "Models\\DanhMuc.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T17:25:34.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DonHang.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\DonHang.cs",
+              "RelativeDocumentMoniker": "Models\\DonHang.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\DonHang.cs",
+              "RelativeToolTip": "Models\\DonHang.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T02:58:18.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChiTietDonHang.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\ChiTietDonHang.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ChiTietDonHang.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\ChiTietDonHang.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ChiTietDonHang.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T16:50:00.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SanPhams.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\SanPhams.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\SanPhams.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\SanPhams.cshtml",
+              "RelativeToolTip": "Views\\Admin\\SanPhams.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAABsAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T04:46:18.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "Models\\SanPham.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\SanPham.cs",
+              "RelativeToolTip": "Models\\SanPham.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T04:50:56.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "XoaSanPhams.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\XoaSanPhams.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\XoaSanPhams.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\XoaSanPhams.cshtml",
+              "RelativeToolTip": "Views\\Admin\\XoaSanPhams.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T14:22:37.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Dashboard.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T13:58:21.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CTGioHang.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\CTGioHang.cs",
+              "RelativeDocumentMoniker": "Models\\CTGioHang.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\CTGioHang.cs",
+              "RelativeToolTip": "Models\\CTGioHang.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T01:36:01.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\Checkout.cshtml",
+              "RelativeToolTip": "Views\\SanPhams\\Checkout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T02:57:20.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ThanhCong.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\ThanhCong.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\ThanhCong.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\ThanhCong.cshtml",
+              "RelativeToolTip": "Views\\SanPhams\\ThanhCong.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T03:00:09.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminDashboardVM.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\AdminDashboardVM.cs",
+              "RelativeDocumentMoniker": "Models\\AdminDashboardVM.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\AdminDashboardVM.cs",
+              "RelativeToolTip": "Models\\AdminDashboardVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:21:50.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChonThanhToan.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\ChonThanhToan.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\ChonThanhToan.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\ChonThanhToan.cshtml",
+              "RelativeToolTip": "Views\\SanPhams\\ChonThanhToan.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T11:29:36.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "MoMoQR.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\MoMoQR.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\MoMoQR.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\SanPhams\\MoMoQR.cshtml",
+              "RelativeToolTip": "Views\\SanPhams\\MoMoQR.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T11:45:40.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CheckoutVM.cs",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\CheckoutVM.cs",
+              "RelativeDocumentMoniker": "Models\\CheckoutVM.cs",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Models\\CheckoutVM.cs",
+              "RelativeToolTip": "Models\\CheckoutVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T02:52:00.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "details.js",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Scripts\\details.js",
+              "RelativeDocumentMoniker": "Scripts\\details.js",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Scripts\\details.js",
+              "RelativeToolTip": "Scripts\\details.js",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAQwG8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-19T08:40:14.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T12:35:56.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "thongbao.css",
+              "DocumentMoniker": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Content\\thongbao.css",
+              "RelativeDocumentMoniker": "Content\\thongbao.css",
+              "ToolTip": "C:\\Users\\GiaVy\\Desktop\\Gia Vy\\Code C\u002B\u002B\\WebBanGiayMVC (1)\\WebBanGiayMVC\\Content\\thongbao.css",
+              "RelativeToolTip": "Content\\thongbao.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-19T08:38:46.853Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

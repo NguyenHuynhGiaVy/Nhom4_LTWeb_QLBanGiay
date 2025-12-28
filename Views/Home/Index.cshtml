@@ -1,0 +1,66 @@
+﻿@model IEnumerable<WebBanGiayMVC.Models.SanPham>
+@{
+    ViewBag.Title = "Index";
+}
+<!-- HERO SECTION -->
+<section class="hero-section" id="trang-chu">
+    <div class="hero-content" data-aos="fade-up">
+        <h1 class="hero-title" id="tieu-de-chinh">NIKE STORE</h1>
+        <p class="hero-subtitle" id="phu-de-chinh">Khám phá bộ sưu tập giày Nike mới nhất với công nghệ tiên tiến</p>
+        <a href="@Url.Action("Index", "SanPhams")" class="btn hero-btn" id="nut-mua-ngay">
+            <i class="fas fa-shopping-bag"></i> MUA NGAY
+        </a>
+    </div>
+</section>
+
+<!-- SLIDESHOW SẢN PHẨM NỔI BẬT -->
+<section class="container my-5" id="phan-slideshow">
+    <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+
+    <div class="slideshow-container position-relative">
+
+        @{
+            int index = 0;
+        }
+
+        @foreach (var item in Model)
+        {
+            <div class="slide @(index == 0 ? "active" : "")"
+                 style="display: @(index == 0 ? "block" : "none");">
+                <img src="~/images/@item.HinhAnh"
+                     alt="@item.TenSP"
+                     class="w-100"
+                     style="height: 500px; object-fit: cover; border-radius: 15px;">
+                <div class="slide-content">
+                    <h3 class="text-white" style="text-shadow: 2px 2px 8px rgba(0,0,0,0.8);">
+                        @item.TenSP
+                    </h3>
+                    <p class="text-white mb-3">@item.MoTa</p>
+                    <span class="badge bg-primary fs-5 px-4 py-2">
+                        @string.Format("{0:N0} VNĐ", item.GiaBan)
+                    </span>
+                </div>
+            </div>
+            index++;
+        }
+
+        <!-- Nút điều hướng -->
+        <button class="slide-nav prev" onclick="chuyenSlide(-1)">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slide-nav next" onclick="chuyenSlide(1)">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <!-- Chấm tròn chỉ mục -->
+        <div class="text-center mt-4">
+            @for (int i = 0; i < Model.Count(); i++)
+            {
+                <span class="dot @(i == 0 ? "active" : "")"
+                      onclick="chuyenSlideDen(@i)"
+                      style="cursor:pointer"></span>
+            }
+        </div>
+
+    </div>
+</section>

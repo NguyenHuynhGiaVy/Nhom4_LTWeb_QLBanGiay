@@ -1,0 +1,32 @@
+﻿@model WebBanGiayMVC.Models.KhuyenMai
+
+@{
+    ViewBag.Title = "Xoá khuyến mãi";
+    ViewBag.PageTitle = "Xóa khuyến mãi";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Xóa khuyến mãi</h2>
+
+<div class="alert alert-danger">
+    Bạn có chắc chắn muốn xóa khuyến mãi này?
+</div>
+
+<dl class="dl-horizontal">
+    <dt>Tên khuyến mãi</dt>
+    <dd>@Model.TenKM</dd>
+
+    <dt>Sản phẩm</dt>
+    <dd>@Model.SanPham.TenSP</dd>
+
+    <dt>% Giảm</dt>
+    <dd>@Model.PhanTramGiam %</dd>
+</dl>
+
+@using (Html.BeginForm())
+{
+    @Html.HiddenFor(m => m.MaKM)
+
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a href="@Url.Action("KhuyenMais")" class="btn btn-secondary">Hủy</a>
+}

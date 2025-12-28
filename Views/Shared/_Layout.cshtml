@@ -1,0 +1,451 @@
+﻿@{
+    var db = new WebBanGiayMVC.Models.QLBanGiayEntities();
+    var danhSachDM = db.DanhMuc.Where(d => d.TrangThai == true).ToList();
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike Store - Cửa Hàng Giày Nike Chính Hãng</title>
+
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <!--CSS-->
+    <link href="/Content/style.css" rel="stylesheet" />
+    <link href="/Content/MauSize.css" rel="stylesheet" />
+    <link href="/Content/layout.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+    <!-- THÔNG BÁO KHẨN CẤP  -->
+    <div class="thong-bao-khan-cap" id="thong-bao-khuyen-mai">
+        <i class="fas fa-fire"></i> SALE LỚN CUỐI NĂM - GIẢM MẠNH CHO TẤT CẢ MẶT HÀNG
+        <button class="btn btn-sm btn-outline-light ms-2" onclick="dongThongBao()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- NAVIGATION  -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" id="thanh-dieu-huong-chinh">
+        <div class="container">
+            <!-- Logo  -->
+            <a class="navbar-brand" href="@Url.Action("Index", "Home")" id="logo-nike">
+                <i class="fab fa-nike"></i> NIKE STORE
+            </a>
+
+            <!-- Nút Menu Mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-chinh">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu Chính -->
+            <div class="collapse navbar-collapse" id="menu-chinh">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="@Url.Action("Index", "Home")" id="link-trang-chu">
+                            <i class="fas fa-home"></i> Trang Chủ
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown dropdown-hover">
+                        <a class="nav-link dropdown-toggle" href="@Url.Action("Index", "SanPhams")">
+                            <i class="fas fa-shopping-bag"></i> Sản Phẩm
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item fw-bold" href="@Url.Action("Index", "SanPhams")">Tất cả sản phẩm</a></li>
+                            <li><hr class="dropdown-divider"></li>
+
+                            @foreach (var dm in danhSachDM)
+                            {
+                                <li>
+                                    <a class="dropdown-item" href="@Url.Action("Index", "SanPhams", new { danhMuc = dm.MaCode })">
+                                        @dm.TenDM
+                                    </a>
+                                </li>
+                            }
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="@Url.Action("GioiThieu", "SanPhams")" id="link-gioi-thieu">
+                            <i class="fas fa-info-circle"></i> Giới Thiệu
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- Người Dùng -->
+                <div class="d-flex align-items-center gap-3">
+                    <!-- Tìm Kiếm -->
+                    <form method="get"
+                          action="@Url.Action("Index", "SanPhams")"
+                          class="input-group"
+                          style="width:250px">
+
+                        <input type="text"
+                               class="form-control"
+                               name="kw"
+                               placeholder="Tìm kiếm sản phẩm..."
+                               value="@Request.QueryString["kw"]" />
+
+                        <button class="btn btn-outline-light" type="submit">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+
+
+                    <!-- Dark Mode -->
+                    <button class="btn btn-outline-light" onclick="chuyenDoiCheDoToi()" id="nut-che-do-toi">
+                        <i class="fas fa-moon"></i>
+                    </button>
+
+                    <!-- Giỏ Hàng -->
+                    <a class="btn btn-outline-light position-relative" href="@Url.Action("Cart", "SanPhams")">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            @(ViewBag.CartCount ?? 0)
+                        </span>
+                    </a>
+
+
+                    <!-- Đăng Nhập -->
+                    <ul class="navbar-nav ms-auto">
+                        @if (Session["User"] != null)
+                        {
+                            var user = (WebBanGiayMVC.Models.NguoiDung)Session["User"];
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                                    Chào, @user.HoTen
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Đơn hàng của tôi</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item text-danger" href="@Url.Action("DangXuat", "SanPhams")">Đăng xuất</a></li>
+                                </ul>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" href="@Url.Action("DangNhap", "SanPhams")">
+                                    <i class="fas fa-user"></i> Đăng nhập
+                                </a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    @RenderBody()
+
+    <!--  ĐĂNG NHẬP -->
+    <!-- MODAL ĐĂNG NHẬP -->
+    <div class="modal fade" id="modal-dang-nhap" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-user"></i> Đăng Nhập / Đăng Ký
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- Tabs -->
+                    <ul class="nav nav-tabs" id="tab-dang-nhap" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="tab-dang-nhap-btn" data-bs-toggle="tab" data-bs-target="#form-dang-nhap" type="button">
+                                Đăng Nhập
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="tab-dang-ky-btn" data-bs-toggle="tab" data-bs-target="#form-dang-ky" type="button">
+                                Đăng Ký
+                            </button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content mt-3">
+                        <!-- Form Đăng Nhập -->
+                        <div class="tab-pane fade show active" id="form-dang-nhap">
+                            <form onsubmit="xuLyDangNhap(event)">
+                                <div class="mb-3">
+                                    <label for="email-dang-nhap" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email-dang-nhap" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="mat-khau-dang-nhap" class="form-label">Mật khẩu</label>
+                                    <input type="password" class="form-control" id="mat-khau-dang-nhap" required>
+                                </div>
+                                <div class="mb-3 form-check">
+                                    <input type="checkbox" class="form-check-input" id="ghi-nho-dang-nhap">
+                                    <label class="form-check-label" for="ghi-nho-dang-nhap">
+                                        Ghi nhớ đăng nhập
+                                    </label>
+                                </div>
+
+                                <!-- NÚT ĐĂNG NHẬP NGƯỜI DÙNG -->
+                                <button type="submit" class="btn btn-primary w-100 mb-3">
+                                    <i class="fas fa-sign-in-alt"></i> Đăng Nhập
+                                </button>
+                            </form>
+
+                            <!-- PHÂN CÁCH -->
+                            <div class="text-center my-3">
+                                <hr>
+                                <small class="text-muted bg-white px-3">hoặc</small>
+                            </div>
+
+                            <!-- NÚT ĐĂNG NHẬP ADMIN -->
+                            <button type="button" class="btn btn-warning w-100" onclick="dangNhapAdmin()">
+                                <i class="fas fa-user-shield"></i> Đăng Nhập Admin
+                            </button>
+
+                            <!-- LINK QUÊN MẬT KHẨU -->
+                            <div class="text-center mt-3">
+                                <a href="#" class="text-decoration-none">Quên mật khẩu?</a>
+                            </div>
+                        </div>
+
+                        <!-- Form Đăng Ký -->
+                        <div class="tab-pane fade" id="form-dang-ky">
+                            <form onsubmit="xuLyDangKy(event)">
+                                <div class="mb-3">
+                                    <label for="ho-ten-dang-ky" class="form-label">Họ và tên</label>
+                                    <input type="text" class="form-control" id="ho-ten-dang-ky" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email-dang-ky" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email-dang-ky" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="so-dien-thoai-dang-ky" class="form-label">Số điện thoại</label>
+                                    <input type="tel" class="form-control" id="so-dien-thoai-dang-ky" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="mat-khau-dang-ky" class="form-label">Mật khẩu</label>
+                                    <input type="password" class="form-control" id="mat-khau-dang-ky" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="xac-nhan-mat-khau" class="form-label">Xác nhận mật khẩu</label>
+                                    <input type="password" class="form-control" id="xac-nhan-mat-khau" required>
+                                </div>
+                                <div class="mb-3 form-check">
+                                    <input type="checkbox" class="form-check-input" id="dong-y-dieu-khoan" required>
+                                    <label class="form-check-label" for="dong-y-dieu-khoan">
+                                        Tôi đồng ý với <a href="#">điều khoản sử dụng</a>
+                                    </label>
+                                </div>
+                                <button type="submit" class="btn btn-success w-100">
+                                    <i class="fas fa-user-plus"></i> Đăng Ký
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL ĐĂNG NHẬP ADMIN -->
+    <div class="modal fade" id="modal-dang-nhap-admin" tabindex="-1">
+        <div class="modal-dialog modal-sm">
+            <div class="modal-content">
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title">
+                        <i class="fas fa-user-shield"></i> Đăng Nhập Admin
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                @using (Html.BeginForm("Login", "Admin", FormMethod.Post))
+                {
+                    <div class="modal-body">
+
+                        <div class="alert alert-info">
+                            <i class="fas fa-info-circle"></i>
+                            <strong>Demo:</strong><br>
+                            Username: <code>admin</code><br>
+                            Password: <code>admin123</code>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">
+                                <i class="fas fa-user"></i> Username
+                            </label>
+                            <input type="text" name="username" class="form-control" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">
+                                <i class="fas fa-lock"></i> Password
+                            </label>
+                            <input type="password" name="password" class="form-control" required>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-warning">
+                                <i class="fas fa-sign-in-alt"></i> Đăng Nhập Admin
+                            </button>
+
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                                <i class="fas fa-times"></i> Hủy
+                            </button>
+                        </div>
+
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+
+    <!-- THANH TOÁN -->
+    <div class="modal fade" id="modal-thanh-toan" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-credit-card"></i> Thanh Toán Đơn Hàng
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form onsubmit="xuLyThanhToan(event)" id="form-thanh-toan">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h6>Thông Tin Giao Hàng</h6>
+                                <div class="mb-3">
+                                    <label for="ho-ten-giao-hang" class="form-label">Họ và tên</label>
+                                    <input type="text" class="form-control" id="ho-ten-giao-hang" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="so-dien-thoai-giao-hang" class="form-label">Số điện thoại</label>
+                                    <input type="tel" class="form-control" id="so-dien-thoai-giao-hang" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="dia-chi-giao-hang" class="form-label">Địa chỉ</label>
+                                    <textarea class="form-control" id="dia-chi-giao-hang" rows="3" required></textarea>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <h6>Phương Thức Thanh Toán</h6>
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="phuong-thuc-thanh-toan" id="thanh-toan-cod" value="cod" checked>
+                                        <label class="form-check-label" for="thanh-toan-cod">
+                                            <i class="fas fa-money-bill"></i> Thanh toán khi nhận hàng
+                                        </label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="phuong-thuc-thanh-toan" id="thanh-toan-the" value="card">
+                                        <label class="form-check-label" for="thanh-toan-the">
+                                            <i class="fas fa-credit-card"></i> Thanh toán bằng thẻ
+                                        </label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="phuong-thuc-thanh-toan" id="thanh-toan-momo" value="momo">
+                                        <label class="form-check-label" for="thanh-toan-momo">
+                                            <i class="fas fa-mobile-alt"></i> Thanh toán MoMo
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h6>Tóm Tắt Đơn Hàng</h6>
+                                        <div id="tom-tat-don-hang">
+                                            <!-- JavaScript -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex justify-content-between mt-4">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                                <i class="fas fa-arrow-left"></i> Quay Lại
+                            </button>
+                            <button type="submit" class="btn btn-success">
+                                <i class="fas fa-check"></i> Xác Nhận Đặt Hàng
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER  -->
+    <footer class="footer" id="chan-trang">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <h5 class="footer-title">NIKE STORE</h5>
+                    <p>Cửa hàng giày Nike chính hãng với chất lượng tốt nhất và giá cả hợp lý.</p>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="footer-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="footer-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="footer-title">Danh Mục</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link">Giày Chạy Bộ</a></li>
+                        <li><a href="#" class="footer-link">Giày Bóng Rổ</a></li>
+                        <li><a href="#" class="footer-link">Giày Lifestyle</a></li>
+                        <li><a href="#" class="footer-link">Phụ Kiện</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="footer-title">Hỗ Trợ</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link">Chính Sách Đổi Trả</a></li>
+                        <li><a href="#" class="footer-link">Hướng Dẫn Chọn Size</a></li>
+                        <li><a href="#" class="footer-link">Câu Hỏi Thường Gặp</a></li>
+                        <li><a href="#" class="footer-link">Liên Hệ</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="footer-title">Liên Hệ</h5>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Đường ABC, Quận 1, TP.HCM</p>
+                    <p><i class="fas fa-phone"></i> 0123-456-789</p>
+                    <p><i class="fas fa-envelope"></i> info@nikestore.vn</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 Nike Store</p>
+            </div>
+        </div>
+    </footer>
+
+    <!--  NÚT CUỘN LÊN TOP  -->
+    <button class="btn btn-primary position-fixed bottom-0 end-0 m-4 rounded-circle"
+            onclick="cuonLenDau()"
+            id="nut-cuon-len"
+            style="width: 50px; height: 50px; display: none; z-index: 999;">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="/Scripts/script.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            setTimeout(batDauSlideshow, 500);
+        });
+    </script>
+    <script src="/Scripts/details.js"></script>
+    @RenderSection("scripts", required: false)
+
+</body>
+</html>
+
+

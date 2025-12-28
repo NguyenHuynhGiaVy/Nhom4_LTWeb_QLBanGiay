@@ -1,0 +1,17 @@
+﻿@model WebBanGiayMVC.Models.NguoiDung
+@{
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h4>Chi tiết người dùng</h4>
+
+<table class="table table-bordered">
+    <tr><th>Họ tên</th><td>@Model.HoTen</td></tr>
+    <tr><th>Email</th><td>@Model.Email</td></tr>
+    <tr><th>Điện thoại</th><td>@Model.DienThoai</td></tr>
+    <tr><th>Địa chỉ</th><td>@Model.DiaChi</td></tr>
+    <tr><th>Vai trò</th><td>@Model.VaiTro</td></tr>
+    <tr><th>Trạng thái</th><td>@(Model.TrangThai ? "Hoạt động" : "Bị khóa")</td></tr>
+</table>
+
+<a href="@Url.Action("NguoiDungs")" class="btn btn-secondary">Quay lại</a>

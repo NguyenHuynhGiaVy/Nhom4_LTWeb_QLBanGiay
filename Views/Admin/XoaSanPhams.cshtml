@@ -1,0 +1,39 @@
+﻿@model WebBanGiayMVC.Models.SanPham
+
+@{
+    ViewBag.Title = "Xóa sản phẩm";
+    ViewBag.PageTitle = "Xóa sản phẩm";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<div class="card shadow-sm mx-auto" style="max-width:600px;">
+    <div class="card-body text-center">
+
+        <h4 class="text-danger mb-3">
+            ⚠️ Bạn có chắc muốn xóa sản phẩm này?
+        </h4>
+
+        <img src="~/Content/images/@Model.HinhAnh"
+             class="img-thumbnail mb-3"
+             style="max-height:150px" />
+
+        <p><strong>Tên sản phẩm:</strong> @Model.TenSP</p>
+        <p><strong>Giá:</strong> @Model.GiaBan.ToString("N0") đ</p>
+        <p><strong>Tồn kho:</strong> @Model.SoLuongTon</p>
+
+        @using (Html.BeginForm())
+        {
+            @Html.AntiForgeryToken()
+            @Html.HiddenFor(m => m.MaSP)
+
+            <button type="submit" class="btn btn-danger">
+                🗑️ Xác nhận xóa
+            </button>
+
+            <a href="@Url.Action("SanPhams")"
+               class="btn btn-secondary ms-2">
+                ⬅ Quay lại
+            </a>
+        }
+    </div>
+</div>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="94f25968b6ff4182b30a7ddfaaa9bd67" Name="Diagram1">
+        <EntityTypeShape EntityType="QLBanGiayModel.ChiTietDonHang" Width="1.5" PointX="5.25" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLBanGiayModel.DanhMuc" Width="1.5" PointX="0.75" PointY="3.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLBanGiayModel.DonHang" Width="1.5" PointX="3" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLBanGiayModel.KhuyenMai" Width="1.5" PointX="5.25" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLBanGiayModel.NguoiDung" Width="1.5" PointX="0.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLBanGiayModel.SanPham" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <AssociationConnector Association="QLBanGiayModel.FK__ChiTietDon__MaDH__5165187F" ManuallyRouted="false" />
+        <AssociationConnector Association="QLBanGiayModel.FK__ChiTietDon__MaSP__52593CB8" ManuallyRouted="false" />
+        <AssociationConnector Association="QLBanGiayModel.FK__SanPham__MaDM__412EB0B6" ManuallyRouted="false" />
+        <AssociationConnector Association="QLBanGiayModel.FK__DonHang__MaND__4CA06362" ManuallyRouted="false" />
+        <AssociationConnector Association="QLBanGiayModel.FK__KhuyenMai__MaSP__47DBAE45" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

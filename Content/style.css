@@ -1,0 +1,658 @@
+
+:root {
+    --mau-chinh: #ff6b35;
+    --mau-phu: #1a1a1a;
+    --mau-trang: #ffffff;
+    --mau-chu: #333;
+    --mau-nen: #f8f9fa;
+    --mau-hover: #e55a2b;
+    --bong: 0 4px 15px rgba(0,0,0,0.1);
+    --chuyen-tiep: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: var(--mau-chu);
+    background-color: var(--mau-nen);
+}
+
+/* CHẾ ĐỘ TỐI  */
+.che-do-toi {
+    --mau-nen: #1a1a1a;
+    --mau-chu: #ffffff;
+    --mau-trang: #2d2d2d;
+}
+
+.che-do-toi .navbar {
+    background-color: var(--mau-phu) !important;
+}
+
+.che-do-toi .card {
+    background-color: var(--mau-trang);
+    color: var(--mau-chu);
+}
+
+#tab-dang-ky-btn {
+    color: black !important;
+}
+
+#tab-dang-nhap-btn{
+   color: black !important; 
+}
+
+#tab-mo-ta-btn{
+   color: black !important; 
+}
+
+
+/*  THÔNG BÁO KHẨN CẤP - Inline CSS Example  */
+.thong-bao-khan-cap {
+    background: linear-gradient(45deg, #ff6b35, #ff8c42) !important;
+    color: white !important;
+    text-align: center !important;
+    padding: 10px !important;
+    font-weight: bold !important;
+    animation: nhap-nhay 2s infinite !important;
+}
+
+@keyframes nhap-nhay {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+/*  LOADING ANIMATION  */
+.dang-tai {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #ff6b35;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: quay 1s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes quay {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/*  THANH ĐIỀU HƯỚNG  */
+.navbar {
+    background: linear-gradient(135deg, var(--mau-phu), #333);
+    box-shadow: var(--bong);
+    transition: var(--chuyen-tiep);
+}
+
+.navbar.cuon-xuong {
+    background: rgba(26, 26, 26, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--mau-chinh) !important;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: 500;
+    transition: var(--chuyen-tiep);
+    position: relative;
+}
+
+.nav-link:hover {
+    color: var(--mau-chinh) !important;
+    transform: translateY(-2px);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--mau-chinh);
+    transition: var(--chuyen-tiep);
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* HERO SECTION */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('/images/slider3.png') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    z-index: 2;
+    max-width: 800px;
+    padding: 2rem;
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    animation: hieu-ung-len 1s ease-out;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    animation: hieu-ung-len 1s ease-out 0.3s both;
+}
+
+.hero-btn {
+    background: var(--mau-chinh);
+    color: white;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    transition: var(--chuyen-tiep);
+    animation: hieu-ung-len 1s ease-out 0.6s both;
+    box-shadow: var(--bong);
+}
+
+.hero-btn:hover {
+    background: var(--mau-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 107, 53, 0.4);
+}
+
+/*  HIỆU ỨNG ANIMATION */
+@keyframes hieu-ung-len {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes truot-vao {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* THẺ SẢN PHẨM */
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--bong);
+    transition: var(--chuyen-tiep);
+    height: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.product-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: var(--chuyen-tiep);
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.1);
+}
+
+.product-info {
+    padding: 1.5rem;
+}
+
+.product-title {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--mau-phu);
+    margin-bottom: 0.5rem;
+}
+
+.product-price {
+    font-size: 1.5rem;
+    color: var(--mau-chinh);
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.product-rating {
+    color: #ffc107;
+    margin-bottom: 1rem;
+}
+
+.btn-add-cart {
+    width: 100%;
+    background: var(--mau-chinh);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: var(--chuyen-tiep);
+}
+
+.btn-add-cart:hover {
+    background: var(--mau-hover);
+    transform: translateY(-2px);
+}
+
+/* TIÊU ĐỀ PHẦN */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--mau-phu);
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background: var(--mau-chinh);
+    border-radius: 2px;
+}
+
+/*  SLIDESHOW */
+.slideshow-container {
+    position: relative;
+    max-width: 100%;
+    margin: auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--bong);
+}
+
+.slide {
+    display: none;
+    position: relative;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.slide-content {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.slide-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.8);
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: var(--chuyen-tiep);
+}
+
+.slide-nav:hover {
+    background: white;
+    box-shadow: var(--bong);
+}
+
+.prev {
+    left: 20px;
+}
+
+.next {
+    right: 20px;
+}
+
+/* SIDEBAR GIỎ HÀNG  */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 400px;
+    height: 100vh;
+    background: white;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+    transition: var(--chuyen-tiep);
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.cart-sidebar.active {
+    right: 0;
+}
+
+.cart-header {
+    background: var(--mau-phu);
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-item {
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    gap: 1rem;
+}
+
+.cart-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* MODAL STYLES */
+.modal-content {
+    border-radius: 15px;
+    border: none;
+    box-shadow: var(--bong);
+}
+
+.modal-header {
+    background: var(--mau-chinh);
+    color: white;
+    border-radius: 15px 15px 0 0;
+}
+
+/*  FORM STYLES  */
+.form-control {
+    border-radius: 8px;
+    border: 2px solid #e9ecef;
+    padding: 12px;
+    transition: var(--chuyen-tiep);
+}
+
+.form-control:focus {
+    border-color: var(--mau-chinh);
+    box-shadow: 0 0 0 0.2rem rgba(255, 107, 53, 0.25);
+}
+
+/* FOOTER */
+.footer {
+    background: var(--mau-phu);
+    color: white;
+    padding: 3rem 0 1rem;
+    margin-top: 5rem;
+}
+
+.footer-title {
+    color: var(--mau-chinh);
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.footer-link {
+    color: #ccc;
+    text-decoration: none;
+    transition: var(--chuyen-tiep);
+}
+
+.footer-link:hover {
+    color: var(--mau-chinh);
+}
+
+
+
+/* RESPONSIVE DESIGN  */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .cart-sidebar {
+        width: 100%;
+        right: -100%;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+/* Nút admin có hiệu ứng đặc biệt */
+.btn-warning {
+    background: linear-gradient(45deg, #ffc107, #ffca2c);
+    border: none;
+    box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3);
+    transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 193, 7, 0.4);
+    background: linear-gradient(45deg, #ffca2c, #ffc107);
+}
+
+/* Modal admin có viền đặc biệt */
+#modal-dang-nhap-admin .modal-content {
+    border: 2px solid #ffc107;
+    box-shadow: 0 10px 30px rgba(255, 193, 7, 0.2);
+}
+
+/* Phân cách đẹp */
+.text-center hr {
+    position: relative;
+    border: none;
+    height: 1px;
+    background: #dee2e6;
+}
+
+.text-center small {
+    position: relative;
+    top: -10px;
+}
+
+/* Animation cho icon admin */
+.fa-user-shield {
+    animation: shield-glow 2s infinite;
+}
+
+@keyframes shield-glow {
+    0%, 100% { 
+        color: #ffc107; 
+        text-shadow: 0 0 5px rgba(255, 193, 7, 0.5);
+    }
+    50% { 
+        color: #ffca2c; 
+        text-shadow: 0 0 10px rgba(255, 193, 7, 0.8);
+    }
+}
+
+/* Alert info trong modal admin */
+.alert-info {
+    background-color: rgba(13, 202, 240, 0.1);
+    border-color: #0dcaf0;
+    color: #055160;
+}
+
+.alert-info code {
+    background-color: #e7f3ff;
+    color: #0c63e4;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* SLIDESHOW KHÔNG JAVASCRIPT – CHỈ CSS + RADIO */
+.slideshow-nojs {
+    position: relative;
+    position: relative;
+    max-width: 100%;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.slide-radio {
+    display: none;
+}
+
+.slides-wrapper {
+    position: relative;
+    width: 100%;
+    height: 550px;
+}
+
+.slide-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+    background: #000;
+}
+
+.slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.85;
+}
+
+.slide-caption {
+    position: absolute;
+    bottom: 40px;
+    left:  left: 50px;
+    color: white;
+    max-width: 500px;
+    z-index: 2;
+}
+
+.slide-caption h3 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.8);
+    margin-bottom: 1rem;
+}
+
+.price-badge {
+    display: inline-block;
+    background: #ff6b35;
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+    padding: 12px 30px;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(255,107,53,0.4);
+}
+
+/* Hiển thị slide tương ứng với radio được check */
+@for (int i = 1; i <= 6; i++)
+{
+    <text>
+    #slide@(i):checked ~ .slides-wrapper .slide-item:nth-child(@i) {
+        opacity: 1;
+    }
+    #slide@(i):checked ~ .slide-controls .control-dot:nth-child(@i) {
+        background: #ff6b35;
+        transform: scale(1.3);
+    }
+    </text>
+}
+
+/* Nút prev/next */
+.prev-label, .next-label {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    user-select: none;
+    transition: all 0.3s;
+}
+
+.prev-label { left: 20px; }
+.next-label { right: 20px; }
+
+.prev-label:hover, .next-label:hover {
+    background: #ff6b35;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.btn-outline-secondary {
+    border-color: #dee2e6;
+    color: #000;
+}
+
+    .btn-outline-secondary:hover {
+        background-color: #f8f9fa;
+        color: #000;
+        border-color: #dee2e6;
+    }
+
+input[readonly] {
+    border-left: none;
+    border-right: none;
+    font-weight: 600;
+}

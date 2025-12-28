@@ -1,0 +1,72 @@
+﻿@model IEnumerable<WebBanGiayMVC.Models.NguoiDung>
+
+@{
+    ViewBag.Title = "Quản lý người dùng";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h4 class="mb-3">Quản lý người dùng</h4>
+
+<table class="table table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Họ tên</th>
+            <th>Email</th>
+            <th>Điện thoại</th>
+            <th>Vai trò</th>
+            <th>Trạng thái</th>
+            <th>Ngày tạo</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var u in Model)
+        {
+            <tr>
+                <td>@u.HoTen</td>
+                <td>@u.Email</td>
+                <td>@u.DienThoai</td>
+                <td>
+                    @if (u.VaiTro == "Admin")
+                    {
+                        <span class="badge bg-danger">Admin</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-secondary">User</span>
+                    }
+                </td>
+                <td>
+                    @if (u.TrangThai == true)
+                    {
+                        <span class="badge bg-success">Hoạt động</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-dark">Bị khóa</span>
+                    }
+                </td>
+                <td>@u.NgayTao</td>
+                <td>
+                    <a href="@Url.Action("ChiTietNguoiDung", "Admin", new { id = u.MaND })"
+                       class="btn btn-info btn-sm">Xem</a>
+
+                    @if (u.VaiTro != "Admin")
+                    {
+                        if (u.TrangThai == false)
+                        {
+                            <a href="@Url.Action("KhoaNguoiDung", "Admin", new { id = u.MaND })"
+                               class="btn btn-warning btn-sm"
+                               onclick="return confirm('Khóa tài khoản này?')">Khóa</a>
+                        }
+                        else
+                        {
+                            <a href="@Url.Action("MoKhoaNguoiDung", "Admin", new { id = u.MaND })"
+                               class="btn btn-success btn-sm">Mở</a>
+                        }
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

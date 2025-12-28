@@ -1,0 +1,47 @@
+﻿@model IEnumerable<WebBanGiayMVC.Models.DonHang>
+
+@{
+    ViewBag.Title = "Quản lý đơn hàng";
+    ViewBag.PageTitle = "Quản lý đơn hàng";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<table class="table table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Mã ĐH</th>
+            <th>Ngày đặt</th>
+            <th>Khách</th>
+            <th>Tổng tiền</th>
+            <th>Thanh toán</th>
+            <th>Trạng thái</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var dh in Model)
+        {
+            <tr>
+                <td>#@dh.MaDH</td>
+                <td>@dh.NgayDat</td>
+                <td>@dh.TenKH</td>
+                <td class="text-danger fw-bold">@dh.TongTien.ToString("N0") đ</td>
+                <td>@dh.PhuongThucThanhToan</td>
+                <td>
+                    <span class="badge
+                        @(dh.TrangThai == "Hoàn thành" ? "bg-success" :
+                          dh.TrangThai == "Đã hủy" ? "bg-danger" :
+                          "bg-warning")">
+                        @dh.TrangThai
+                    </span>
+                </td>
+                <td>
+                    <a class="btn btn-sm btn-primary"
+                       href="@Url.Action("ChiTietDonHang","Admin",new { id = dh.MaDH })">
+                        Xem
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

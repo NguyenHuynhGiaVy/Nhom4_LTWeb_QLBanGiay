@@ -1,0 +1,370 @@
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\WebBanGiayMVC.dll.config
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\WebBanGiayMVC.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\WebBanGiayMVC.pdb
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\csc.exe
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\csc.exe.config
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\csc.rsp
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\csi.exe
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\csi.exe.config
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\csi.rsp
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.AppContext.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Collections.Immutable.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Console.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Globalization.Calendars.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.IO.Compression.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.IO.FileSystem.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Net.Http.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Net.Sockets.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Reflection.Metadata.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.ValueTuple.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Xml.XPath.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\vbc.exe
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\vbc.exe.config
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\vbc.rsp
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\VBCSCompiler.exe
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\roslyn\VBCSCompiler.exe.config
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\Antlr3.Runtime.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\EntityFramework.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\EntityFramework.SqlServer.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\Microsoft.Web.Infrastructure.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\Newtonsoft.Json.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.Helpers.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.Mvc.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.Optimization.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.Razor.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.WebPages.Deployment.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.WebPages.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.WebPages.Razor.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\WebGrease.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\EntityFramework.xml
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\EntityFramework.SqlServer.xml
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.Helpers.xml
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.Mvc.xml
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.Optimization.xml
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.Razor.xml
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.WebPages.xml
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.WebPages.Deployment.xml
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\System.Web.WebPages.Razor.xml
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\Newtonsoft.Json.xml
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\Antlr3.Runtime.pdb
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.csproj.AssemblyReference.cache
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.csproj.CoreCompileInputs.cache
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\obj\Debug\WebBanGi.29860082.Up2Date
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.dll
+D:\Visual Studio\LT.NET\LT.Net_QLCuaHangTienLoi\WebBanGiayMVC\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.pdb
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\WebBanGiayMVC.dll.config
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\WebBanGiayMVC.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\WebBanGiayMVC.pdb
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csc.exe
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csc.exe.config
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csc.rsp
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csi.exe
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csi.exe.config
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csi.rsp
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.AppContext.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Console.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.IO.Compression.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Net.Http.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Net.Sockets.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.ValueTuple.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Xml.XPath.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\vbc.exe
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\vbc.exe.config
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\vbc.rsp
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\VBCSCompiler.exe
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Antlr3.Runtime.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\EntityFramework.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\EntityFramework.SqlServer.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Newtonsoft.Json.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Helpers.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Mvc.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Optimization.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Razor.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.Deployment.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.Razor.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\WebGrease.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\EntityFramework.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\EntityFramework.SqlServer.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Helpers.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Mvc.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Optimization.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Razor.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.Deployment.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.Razor.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Newtonsoft.Json.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Antlr3.Runtime.pdb
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.csproj.AssemblyReference.cache
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.csproj.CoreCompileInputs.cache
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\obj\Debug\WebBanGi.29860082.Up2Date
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Lap Trinh WEB nam 3\WebBanGiayMVC_Nhom4\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.pdb
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\WebBanGiayMVC.dll.config
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\WebBanGiayMVC.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\WebBanGiayMVC.pdb
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csc.exe
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csc.exe.config
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csc.rsp
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csi.exe
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csi.exe.config
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\csi.rsp
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.AppContext.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Collections.Immutable.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Console.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Globalization.Calendars.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.IO.Compression.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.IO.FileSystem.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Net.Http.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Net.Sockets.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Reflection.Metadata.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.ValueTuple.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Xml.XPath.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\vbc.exe
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\vbc.exe.config
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\vbc.rsp
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\VBCSCompiler.exe
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\roslyn\VBCSCompiler.exe.config
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Antlr3.Runtime.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\EntityFramework.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\EntityFramework.SqlServer.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Microsoft.Web.Infrastructure.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Newtonsoft.Json.Bson.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Newtonsoft.Json.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Buffers.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Memory.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Net.Http.Formatting.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Numerics.Vectors.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Threading.Tasks.Extensions.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Helpers.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Http.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Http.WebHost.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Mvc.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Optimization.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Razor.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.Deployment.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.Razor.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\WebGrease.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\EntityFramework.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\EntityFramework.SqlServer.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Newtonsoft.Json.Bson.pdb
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Newtonsoft.Json.Bson.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Buffers.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Memory.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Net.Http.Formatting.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Numerics.Vectors.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Threading.Tasks.Extensions.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Http.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Http.WebHost.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Helpers.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Mvc.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Optimization.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.Razor.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.Deployment.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\System.Web.WebPages.Razor.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Newtonsoft.Json.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Antlr3.Runtime.pdb
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.csproj.AssemblyReference.cache
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.csproj.CoreCompileInputs.cache
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\obj\Debug\WebBanGi.29860082.Up2Date
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.dll
+D:\Download\WebBanGiayMVC_Nhom4_2\WebBanGiayMVC_Nhom4\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.pdb
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\WebBanGiayMVC.dll.config
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\WebBanGiayMVC.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\WebBanGiayMVC.pdb
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\csc.exe
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\csc.exe.config
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\csc.rsp
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\csi.exe
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\csi.exe.config
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\csi.rsp
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.AppContext.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Console.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.IO.Compression.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Net.Http.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Net.Sockets.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.ValueTuple.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Xml.XPath.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\vbc.exe
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\vbc.exe.config
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\vbc.rsp
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\VBCSCompiler.exe
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\Antlr3.Runtime.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\EntityFramework.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\EntityFramework.SqlServer.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\Newtonsoft.Json.Bson.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\Newtonsoft.Json.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Buffers.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Memory.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Net.Http.Formatting.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Numerics.Vectors.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Helpers.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Http.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Http.WebHost.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Mvc.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Optimization.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Razor.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.WebPages.Deployment.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.WebPages.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.WebPages.Razor.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\WebGrease.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\EntityFramework.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\EntityFramework.SqlServer.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\Newtonsoft.Json.Bson.pdb
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\Newtonsoft.Json.Bson.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Buffers.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Memory.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Net.Http.Formatting.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Numerics.Vectors.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Http.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Http.WebHost.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Helpers.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Mvc.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Optimization.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.Razor.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.WebPages.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.WebPages.Deployment.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\System.Web.WebPages.Razor.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\Newtonsoft.Json.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\Antlr3.Runtime.pdb
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.csproj.AssemblyReference.cache
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.csproj.CoreCompileInputs.cache
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\obj\Debug\WebBanGi.29860082.Up2Date
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.dll
+C:\Users\GiaVy\Desktop\Gia Vy\Code C++\WebBanGiayMVC (1)\WebBanGiayMVC\obj\Debug\WebBanGiayMVC.pdb

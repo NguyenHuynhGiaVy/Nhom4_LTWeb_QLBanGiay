@@ -1,0 +1,138 @@
+﻿@model IEnumerable<WebBanGiayMVC.Models.SanPham>
+@{
+    ViewBag.Title = "Giỏ hàng";
+    var giohang = Session["giohang"] as Dictionary<string, WebBanGiayMVC.Models.CTGioHang>
+                  ?? new Dictionary<string, WebBanGiayMVC.Models.CTGioHang>();
+
+    decimal tongTien = giohang.Sum(x => x.Value.SoLuong * x.Value.DonGia);
+}
+
+<div class="container my-5">
+    <div class="row">
+        <div class="col-12 mb-4">
+            <h2 class="fw-bold"><i class="fas fa-shopping-basket me-2"></i>Giỏ hàng của bạn</h2>
+        </div>
+
+        @if (giohang.Count == 0)
+        {
+            <div class="col-12 text-center py-5">
+                <img src="https://cdn-icons-png.flaticon.com/512/2038/2038854.png" width="120" class="mb-3 opacity-50">
+                <h3>Giỏ hàng đang trống</h3>
+                <a href="@Url.Action("Index", "SanPhams")" class="btn btn-primary mt-3 px-4 rounded-pill">Tiếp tục mua sắm</a>
+            </div>
+        }
+        else
+        {
+            <div class="col-lg-8">
+                <div class="card shadow-sm border-0 mb-4">
+                    <div class="table-responsive">
+                        <table class="table align-middle mb-0">
+                            <thead class="bg-light">
+                                <tr>
+                                    <th class="ps-4">Sản phẩm</th>
+                                    <th>Đơn giá</th>
+                                    <th style="width: 160px;">Số lượng</th>
+                                    <th>Thành tiền</th>
+                                    <th class="text-center">Xóa</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in giohang)
+                                {
+                                    var spInfo = Model.FirstOrDefault(s => s.MaSP == item.Value.MaSP);
+                                    int tonKho = spInfo?.SoLuongTon ?? 0;
+                                    string hinhAnh = spInfo != null ? spInfo.HinhAnh : "default.jpg";
+
+                                    <tr>
+                                        <td class="ps-4 py-3">
+                                            <div class="d-flex align-items-center">
+                                                <img src="~/Content/images/@hinhAnh" class="rounded me-3" style="width: 70px; height: 70px; object-fit: cover;">
+                                                <div>
+                                                    <div class="fw-bold">@item.Value.TenSP</div>
+                                                    <small class="text-muted">Size: @item.Value.KichCo | Màu: @item.Value.MauSac</small>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>@item.Value.DonGia.ToString("N0") VNĐ</td>
+                                        <td>
+                                            @using (Html.BeginForm("CapNhatSoLuong", "SanPhams", FormMethod.Post, new { @class = "d-inline" }))
+                                            {
+                                                <input type="hidden" name="key" value="@item.Key" />
+
+                                                <div class="input-group input-group-sm border rounded" style="width: 120px;">
+                                                    <button type="submit" name="btnAction" value="giam" class="btn btn-link text-dark shadow-none border-0">
+                                                        <i class="fas fa-minus"></i>
+                                                    </button>
+
+                                                    <input type="number"
+                                                           name="soLuongMoi"
+                                                           class="form-control border-0 text-center bg-transparent p-0 fw-bold"
+                                                           value="@item.Value.SoLuong"
+                                                           min="1"
+                                                           max="@tonKho"
+                                                           onchange="this.form.submit()">
+
+                                                    <button type="submit" name="btnAction" value="tang" class="btn btn-link text-dark shadow-none border-0">
+                                                        <i class="fas fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            }
+                                        </td>
+                                        <td class="text-primary fw-bold">@((item.Value.SoLuong * item.Value.DonGia).ToString("N0")) VNĐ</td>
+                                        <td class="text-center">
+                                            @using (Html.BeginForm("XoaSanPham", "SanPhams", FormMethod.Post))
+                                            {
+                                                <input type="hidden" name="key" value="@item.Key" />
+                                                <button type="submit" class="btn btn-link text-danger p-0 border-0"><i class="fas fa-trash-alt"></i></button>
+                                            }
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between">
+                    <a href="@Url.Action("Index", "SanPhams")" class="btn btn-outline-dark px-4 rounded-pill">Tiếp tục mua sắm</a>
+                    <a href="@Url.Action("XoaHet", "SanPhams")" class="btn btn-outline-danger px-4 rounded-pill" onclick="return confirm('Xóa toàn bộ giỏ hàng?')">Xóa hết</a>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card shadow-sm border-0 p-4">
+                    <h5 class="fw-bold mb-4">TÓM TẮT ĐƠN HÀNG</h5>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Tạm tính:</span>
+                        <span class="fw-bold">@tongTien.ToString("N0") VNĐ</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-3">
+                        <span>Phí vận chuyển:</span>
+                        <span class="text-success">Miễn phí</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <span class="h5 fw-bold">Tổng cộng:</span>
+                        <span class="h4 fw-bold text-primary">@tongTien.ToString("N0") VNĐ</span>
+                    </div>
+
+                    @if (Session["User"] == null)
+                    {
+                        <div class="alert alert-warning small p-2 mb-3">
+                            <i class="fas fa-info-circle"></i> Vui lòng đăng nhập để thanh toán.
+                        </div>
+                        <a href="@Url.Action("DangNhap", "SanPhams")" class="btn btn-dark w-100 py-3 fw-bold rounded-3">
+                            ĐĂNG NHẬP ĐỂ THANH TOÁN
+                        </a>
+                    }
+                    else
+                    {
+                        <a href="@Url.Action("Checkout", "SanPhams")" class="btn btn-nike-main w-100 py-3 fw-bold rounded-3" style="background-color: #fc8d8d; color: #fff;">
+                            TIẾN HÀNH THANH TOÁN
+                        </a>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+</div>

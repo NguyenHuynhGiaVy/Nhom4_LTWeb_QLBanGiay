@@ -1,0 +1,56 @@
+﻿@{
+    ViewBag.Title = "Quản lý sản phẩm";
+    ViewBag.PageTitle = "Quản lý sản phẩm";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<a href="@Url.Action("ThemSanPhams", "Admin")"
+   class="btn btn-success">
+    + Thêm sản phẩm
+</a>
+
+<table class="table table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Hình</th>
+            <th>Tên SP</th>
+            <th>Giá</th>
+            <th>Tồn</th>
+            <th>Trạng thái</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var sp in Model)
+        {
+            <tr>
+                <td>
+                    <img src="~/Content/images/@sp.HinhAnh"
+                         width="60" class="rounded" />
+                </td>
+                <td>@sp.TenSP</td>
+                <td>@sp.GiaBan.ToString("N0") đ</td>
+                <td>@sp.SoLuongTon</td>
+                <td>
+                    @if (sp.TrangThai == true)
+                    {
+                        <span class="badge bg-success">Bán</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">Ẩn</span>
+                    }
+
+                </td>
+                <td>
+                    <a href="@Url.Action("SuaSanPhams", "Admin", new { id = sp.MaSP })"
+                       class="btn btn-warning btn-sm">Sửa</a>
+
+                    <a href="@Url.Action("XoaSanPhams", "Admin", new { id = sp.MaSP })"
+                       onclick="return confirm('Xóa sản phẩm này?')"
+                       class="btn btn-danger btn-sm">Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

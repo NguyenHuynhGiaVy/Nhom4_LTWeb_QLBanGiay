@@ -1,0 +1,37 @@
+﻿/* ===== COLOR ===== */
+.color-option {
+    padding: 6px 14px;
+    border: 1px solid #ccc;
+    border-radius: 999px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    white-space: nowrap;
+    min-width: auto;
+}
+
+/* ===== SIZE ===== */
+.size-option {
+    width: 42px;
+    height: 36px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: #fff;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+    /* HOVER */
+    .color-option:hover,
+    .size-option:hover {
+        border-color: #0d6efd;
+        color: #0d6efd;
+    }
+
+    /* ACTIVE */
+    .color-option.active,
+    .size-option.active {
+        background: #0d6efd;
+        color: #fff;
+        border-color: #0d6efd;
+    }

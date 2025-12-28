@@ -1,0 +1,33 @@
+﻿@{
+    ViewBag.Title = "Thanh toán MoMo";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5 border rounded p-4 text-center shadow">
+
+            <h4 class="mb-3">Quét mã QR để thanh toán MoMo</h4>
+
+            <!-- QR MOMO TĨNH (THẬT) -->
+            <img src="https://developers.momo.vn/v3/assets/images/qr-payment.png"
+                 alt="QR MoMo"
+                 class="img-fluid mb-3"
+                 style="max-width:250px" />
+
+            <p class="text-muted">
+                Sau khi thanh toán xong, bấm nút bên dưới để xác nhận.
+            </p>
+
+            @using (Html.BeginForm("XacNhanMoMo", "SanPhams", FormMethod.Post))
+            {
+                @Html.AntiForgeryToken()
+                <button class="btn btn-success w-100">
+                    ✅ Tôi đã thanh toán
+                </button>
+            }
+
+
+        </div>
+    </div>
+</div>

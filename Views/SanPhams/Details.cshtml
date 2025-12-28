@@ -1,0 +1,203 @@
+﻿@model WebBanGiayMVC.Models.ViewModels.SanPhamDetailVM
+
+
+@{
+    ViewBag.Title = "Chi tiết sản phẩm";
+}
+
+<div class="container my-4">
+    <div class="row g-4">
+
+        <!-- LEFT -->
+        <div class="col-md-6 text-center">
+            <img src="~/Content/images/@Model.HinhAnh"
+                 class="img-fluid rounded mb-3"
+                 style="max-height:450px" />
+        </div>
+
+        <!-- RIGHT -->
+        <div class="col-md-6">
+            <h3 class="fw-bold">@Model.TenSP</h3>
+
+            <!-- PRICE -->
+            @if (Model.GiaSauGiam < Model.GiaBan)
+            {
+                <div class="mb-2">
+                    <del class="text-muted">
+                        @Model.GiaBan.ToString("N0") VNĐ
+                    </del>
+                    <div class="text-danger fw-bold fs-4">
+                        @Model.GiaSauGiam.ToString("N0") VNĐ
+                    </div>
+                </div>
+            }
+            else
+            {
+                <div class="text-primary fw-bold fs-4">
+                    @Model.GiaBan.ToString("N0") VNĐ
+                </div>
+            }
+
+
+            @using (Html.BeginForm("AddToCart", "SanPhams", FormMethod.Post))
+            {
+                <!-- COLOR -->
+                <div class="mb-3">
+                    <strong>Màu sắc:</strong><br />
+
+                    @if (Model.DanhSachMauSac != null && Model.DanhSachMauSac.Any())
+                    {
+                        <div class="d-flex gap-2 flex-wrap">
+                            @foreach (var mau in Model.DanhSachMauSac)
+                            {
+                                <button type="button"
+                                        class="btn btn-outline-secondary color-option"
+                                        data-value="@mau">
+                                    @mau
+                                </button>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <span class="text-danger">Chưa có màu sắc</span>
+                    }
+
+                    <input type="hidden" name="MauSac" id="selectedColor" />
+                </div>
+
+
+                <!-- SIZE -->
+                <div class="mb-3">
+                    <strong>Kích cỡ:</strong><br />
+
+                    @if (Model.DanhSachKichCo != null && Model.DanhSachKichCo.Any())
+                    {
+                        <div class="d-flex gap-2 flex-wrap">
+                            @foreach (var size in Model.DanhSachKichCo)
+                            {
+                                <button type="button"
+                                        class="btn btn-outline-primary size-option"
+                                        data-value="@size">
+                                    @size
+                                </button>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <span class="text-danger">Chưa có kích cỡ</span>
+                    }
+
+                    <input type="hidden" name="KichCo" id="selectedSize" />
+                </div>
+
+
+                <!-- QUANTITY -->
+                <div class="mb-3">
+                    <strong>Số lượng:</strong>
+                    <input type="number"
+                           name="SoLuong"
+                           value="1"
+                           min="1"
+                           max="@Model.SoLuongTon"
+                           class="form-control"
+                           style="width:100px" />
+                    <small class="text-muted">
+                        Còn @Model.SoLuongTon sản phẩm
+                    </small>
+                </div>
+
+                <!-- HIDDEN -->
+                <input type="hidden" name="MaSP" value="@Model.MaSP" />
+                <input type="hidden" name="TenSP" value="@Model.TenSP" />
+                <input type="hidden" name="DonGia" value="@Model.GiaSauGiam" />
+
+                <!-- ACTION -->
+                <button type="submit" class="btn btn-primary w-100">
+                    <i class="fa fa-cart-shopping"></i> Thêm vào giỏ hàng
+                </button>
+            }
+        </div>
+    </div>
+
+    <hr class="my-4" />
+
+    <h5>Mô tả sản phẩm</h5>
+    <p>@Model.MoTa</p>
+    @{
+        var spLienQuan = ViewBag.SanPhamLienQuan as List<WebBanGiayMVC.Models.SanPham>;
+    }
+    @if (spLienQuan != null && spLienQuan.Any())
+    {
+        <hr class="my-5" />
+
+        <h4 class="mb-4">Sản phẩm liên quan</h4>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+            @foreach (var sp in spLienQuan)
+            {
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <a href="@Url.Action("Details", "SanPhams", new { id = sp.MaSP })">
+                            <img src="~/Content/images/@sp.HinhAnh"
+                                 class="card-img-top"
+                                 style="height:200px; object-fit:cover"
+                                 alt="@sp.TenSP" />
+                        </a>
+
+                        <div class="card-body text-center">
+                            <h6 class="fw-bold">@sp.TenSP</h6>
+
+                            <p class="text-primary fw-bold mb-2">
+                                @String.Format("{0:N0} VNĐ", sp.GiaBan)
+                            </p>
+
+                            <a href="@Url.Action("Details", "SanPhams", new { id = sp.MaSP })"
+                               class="btn btn-outline-primary btn-sm w-100">
+                                Xem chi tiết
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+
+</div>
+
+<script>
+    // Chọn màu
+    document.querySelectorAll(".color-option").forEach(btn => {
+        btn.addEventListener("click", function () {
+            document.getElementById("selectedColor").value = this.dataset.value;
+
+            document.querySelectorAll(".color-option")
+                .forEach(b => b.classList.remove("active"));
+
+            this.classList.add("active");
+        });
+    });
+
+    // Chọn size
+    document.querySelectorAll(".size-option").forEach(btn => {
+        btn.addEventListener("click", function () {
+            document.getElementById("selectedSize").value = this.dataset.value;
+
+            document.querySelectorAll(".size-option")
+                .forEach(b => b.classList.remove("active"));
+
+            this.classList.add("active");
+        });
+    });
+
+    document.querySelector("form").onsubmit = function (e) {
+        const color = document.getElementById("selectedColor").value;
+        const size = document.getElementById("selectedSize").value;
+
+        if (!color || !size) {
+            e.preventDefault();
+            alert("Vui lòng chọn đầy đủ Màu sắc và Kích cỡ trước khi thêm vào giỏ hàng!");
+        }
+    };
+</script>

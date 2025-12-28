@@ -1,0 +1,93 @@
+﻿@model WebBanGiayMVC.Models.SanPham
+
+@{
+    ViewBag.Title = "Sửa sản phẩm";
+    ViewBag.PageTitle = "Sửa sản phẩm";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+@using (Html.BeginForm("SuaSanPhams", "Admin",
+    FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.MaSP)
+
+    <div class="mb-3">
+        <label>Tên sản phẩm</label>
+        @Html.TextBoxFor(m => m.TenSP, new { @class = "form-control" })
+    </div>
+
+    <div class="mb-3">
+        <label>Danh mục</label>
+        @Html.DropDownList("MaDM", null, new { @class = "form-control" })
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Màu sắc</label>
+        @Html.TextBoxFor(m => m.MauSac,
+            new
+                {
+                @class = "form-control",
+                placeholder = "VD: Đen, Trắng, Đỏ"
+            })
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Kích cỡ</label>
+        @Html.TextBoxFor(m => m.KichCo,
+            new
+                {
+                @class = "form-control",
+                placeholder = "VD: 38, 39, 40"
+            })
+    </div>
+
+
+
+    <div class="mb-3">
+        <label>Giá bán</label>
+        @Html.TextBoxFor(m => m.GiaBan, new { @class = "form-control" })
+    </div>
+
+    <div class="mb-3">
+        <label>Mô tả</label>
+        @Html.TextBoxFor(m => m.MoTa, new { @class = "form-control" })
+    </div>
+
+    <div class="mb-3">
+        <label>Số lượng tồn</label>
+        @Html.TextBoxFor(m => m.SoLuongTon, new { @class = "form-control" })
+    </div>
+
+    @Html.HiddenFor(m => m.MaSP)
+
+    <!-- GIỮ ẢNH CŨ -->
+    <input type="hidden" name="HinhAnhCu" value="@Model.HinhAnh" />
+
+    <div class="mb-3">
+        <label>Hình ảnh mới</label>
+        <input type="file" name="upload" class="form-control" />
+
+        <!-- PREVIEW ẢNH HIỆN TẠI -->
+        @if (!string.IsNullOrEmpty(Model.HinhAnh))
+        {
+            <img src="~/Content/images/@Model.HinhAnh"
+                 width="120"
+                 class="mt-2 rounded border" />
+        }
+    </div>
+
+    <button class="btn btn-success">Lưu thay đổi</button>
+
+    <div class="form-check">
+        @Html.CheckBox(
+            "TrangThai",
+            Model.TrangThai ?? false,
+            new { @class = "form-check-input" }
+        )
+        <label class="form-check-label">Đang bán</label>
+    </div>
+
+    <button class="btn btn-primary">Lưu thay đổi</button>
+    <a href="@Url.Action("SanPhams")" class="btn btn-secondary">Hủy</a>
+}

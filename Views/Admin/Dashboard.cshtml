@@ -1,0 +1,103 @@
+﻿@model WebBanGiayMVC.Models.AdminDashboardVM
+
+@{
+    ViewBag.Title = "Dashboard";
+    ViewBag.PageTitle = "Dashboard";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<div class="row">
+    <!-- Tổng sản phẩm -->
+    <div class="col-md-3">
+        <div class="card shadow-sm text-center">
+            <div class="card-body">
+                <i class="fas fa-box fa-2x text-primary mb-2"></i>
+                <h3>@Model.TotalProducts</h3>
+                <p class="mb-0">Tổng sản phẩm</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tổng đơn hàng -->
+    <div class="col-md-3">
+        <div class="card shadow-sm text-center">
+            <div class="card-body">
+                <i class="fas fa-shopping-cart fa-2x text-success mb-2"></i>
+                <h3>@Model.TotalOrders</h3>
+                <p class="mb-0">Tổng đơn hàng</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Doanh thu -->
+    <div class="col-md-3">
+        <div class="card shadow-sm text-center">
+            <div class="card-body">
+                <i class="fas fa-dollar-sign fa-2x text-info mb-2"></i>
+                <h3>@Model.TotalRevenue.ToString("N0") VNĐ</h3>
+                <p class="mb-0">Doanh thu</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sản phẩm sắp hết -->
+    <div class="col-md-3">
+        <div class="card shadow-sm text-center">
+            <div class="card-body">
+                <i class="fas fa-exclamation-triangle fa-2x text-warning mb-2"></i>
+                <h3>@Model.LowStockProducts</h3>
+                <p class="mb-0">Sản phẩm sắp hết</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- BIỂU ĐỒ DOANH THU -->
+    <div class="card shadow-sm mt-4">
+        <div class="card-header bg-dark text-white">
+            <i class="fas fa-chart-line"></i> Doanh thu theo ngày của NikeStore
+            <small>(Luôn luôn cập nhật doanh thu khi có đơn hàng mới)</small>
+        </div>
+        <div class="card-body">
+            <canvas id="revenueChart" height="100"></canvas>
+        </div>
+    </div>
+
+</div>
+
+@section scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        const labels = @Html.Raw(Json.Encode(Model.RevenueLabels));
+        const values = @Html.Raw(Json.Encode(Model.RevenueValues));
+
+        new Chart(document.getElementById('revenueChart'), {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: 'Doanh thu',
+                    data: values,
+                    borderColor: '#ff6f00',
+                    backgroundColor: 'rgba(255,111,0,0.2)',
+                    fill: true,
+                    tension: 0.4,
+                    pointRadius: 5
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        ticks: {
+                            stepSize: 1,
+                            callback: v => v + ' Triệu VNĐ'
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+}
+
+
+

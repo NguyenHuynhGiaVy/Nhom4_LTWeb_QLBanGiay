@@ -1,0 +1,29 @@
+﻿@media (min-width: 992px) {
+    .dropdown-hover:hover > .dropdown-menu {
+        display: block;
+        margin-top: 0;
+        border-top: 3px solid #ff4500;
+    }
+}
+
+.dropdown-item {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+
+    .dropdown-item:hover {
+        background-color: #f8f9fa;
+        color: #ff4500 !important;
+        padding-left: 25px; 
+    }
+
+.nav-link.dropdown-toggle::after {
+    display: none !important;
+}
+
+.nav-link {
+    text-decoration: none !important;
+    box-shadow: none !important;
+}
+

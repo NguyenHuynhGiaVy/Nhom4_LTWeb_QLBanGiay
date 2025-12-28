@@ -1,0 +1,276 @@
+﻿@model WebBanGiayMVC.Models.CheckoutVM
+
+@{
+    ViewBag.Title = "Thanh toán đơn hàng";
+}
+
+<style>
+    :root {
+        --nike-black: #111;
+        --nike-gray: #f5f5f5;
+        --nike-accent: #707072;
+    }
+
+    body {
+        background-color: #fff;
+        color: var(--nike-black);
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    }
+
+    .checkout-container {
+        max-width: 1100px;
+        margin: 40px auto;
+    }
+
+    /* Left Column: Form */
+    .section-title {
+        font-size: 1.5rem;
+        font-weight: 500;
+        margin-bottom: 25px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .form-label {
+        font-size: 0.85rem;
+        font-weight: 500;
+        margin-bottom: 8px;
+        color: var(--nike-accent);
+    }
+
+    .form-control, .form-select {
+        border: 1.5px solid #e5e5e5;
+        border-radius: 4px;
+        padding: 12px;
+        font-size: 1rem;
+        transition: border 0.3s;
+    }
+
+        .form-control:focus, .form-select:focus {
+            border-color: var(--nike-black);
+            box-shadow: none;
+            outline: none;
+        }
+
+    /* Right Column: Order Summary */
+    .summary-card {
+        background: var(--nike-gray);
+        border-radius: 8px;
+        padding: 24px;
+        position: sticky;
+        top: 20px;
+    }
+
+    .product-item {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #e5e5e5;
+        pb-3;
+    }
+
+    .product-info h6 {
+        font-weight: 600;
+        margin: 0;
+        font-size: 0.95rem;
+    }
+
+    .product-meta {
+        font-size: 0.85rem;
+        color: var(--nike-accent);
+    }
+
+    .price-row {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 12px;
+        font-size: 1rem;
+    }
+
+    .total-row {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+        padding-top: 20px;
+        border-top: 1px solid #e5e5e5;
+        font-weight: 700;
+        font-size: 1.2rem;
+    }
+
+    .btn-checkout {
+        background: var(--nike-black);
+        color: #fff;
+        border: none;
+        width: 100%;
+        padding: 16px;
+        border-radius: 30px;
+        font-weight: 600;
+        font-size: 1rem;
+        margin-top: 20px;
+        transition: 0.2s;
+    }
+
+        .btn-checkout:hover {
+            background: #333;
+            opacity: 0.9;
+        }
+</style>
+
+<div class="container checkout-container">
+    <div class="row g-5">
+        <div class="col-lg-7">
+            <h3 class="section-title">Thông tin giao hàng</h3>
+
+            @using (Html.BeginForm("Checkout", "SanPhams", FormMethod.Post, new { id = "checkoutForm" }))
+            {
+                @Html.AntiForgeryToken()
+
+                <div class="mb-4">
+                    <label class="form-label">HỌ VÀ TÊN</label>
+                    @Html.TextBoxFor(m => m.HoTen, new { @class = "form-control", placeholder = "Nhập họ tên đầy đủ", required = "required" })
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">SỐ ĐIỆN THOẠI</label>
+                    @Html.TextBoxFor(m => m.DienThoai, new { @class = "form-control", placeholder = "Nhập số điện thoại giao hàng", required = "required" })
+                </div>
+
+                <div class="row g-3 mb-4">
+                    <div class="col-md-4">
+                        <label class="form-label">TỈNH / THÀNH</label>
+                        <select id="tinh" class="form-select" required>
+                            <option value="">Chọn Tỉnh</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">QUẬN / HUYỆN</label>
+                        <select id="huyen" class="form-select" disabled required>
+                            <option value="">Chọn Huyện</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">PHƯỜNG / XÃ</label>
+                        <select id="xa" class="form-select" disabled required>
+                            <option value="">Chọn Xã</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">ĐỊA CHỈ CHI TIẾT (SỐ NHÀ, TÊN ĐƯỜNG)</label>
+                    <input type="text" id="soNha" class="form-control" placeholder="Ví dụ: 123 Đường Nguyễn Huệ" required />
+                </div>
+
+                @Html.HiddenFor(m => m.DiaChi, new { id = "FullAddress" })
+
+                <div class="alert alert-info py-2" style="font-size: 0.85rem;">
+                    💡 Đơn hàng của bạn sẽ được thanh toán bằng hình thức <b>COD (Nhận hàng trả tiền)</b>.
+                </div>
+
+                <button type="submit" class="btn btn-checkout">ĐẶT HÀNG</button>
+            }
+        </div>
+
+        <div class="col-lg-5">
+            <div class="summary-card">
+                <h4 class="mb-4 fw-bold">TÓM TẮT ĐƠN HÀNG</h4>
+
+                <div class="product-list">
+                    @if (Session["giohang"] != null)
+                    {
+                        var giohang = Session["giohang"] as Dictionary<string, WebBanGiayMVC.Models.CTGioHang>;
+                        foreach (var item in giohang.Values)
+                        {
+                            <div class="product-item">
+                                <div class="product-info w-100">
+                                    <div class="d-flex justify-content-between">
+                                        <h6>@item.TenSP.ToUpper()</h6>
+                                        <span>@((item.DonGia * item.SoLuong).ToString("N0")) đ</span>
+                                    </div>
+                                    <div class="product-meta mt-1">
+                                        Màu sắc: @item.MauSac <br />
+                                        Size: @item.KichCo <br />
+                                        Số lượng: @item.SoLuong
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    }
+                </div>
+
+                <div class="mt-4">
+                    <div class="price-row">
+                        <span>Tạm tính</span>
+                        <span>@Model.TongTien.ToString("N0") VNĐ</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Phí vận chuyển</span>
+                        <span>Miễn phí</span>
+                    </div>
+                    <div class="total-row">
+                        <span>TỔNG CỘNG</span>
+                        <span class="text-danger">@Model.TongTien.ToString("N0") VNĐ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.21.1/axios.min.js"></script>
+<script>
+    const tinh = document.getElementById("tinh");
+    const huyen = document.getElementById("huyen");
+    const xa = document.getElementById("xa");
+    const soNha = document.getElementById("soNha");
+    const fullAddrInput = document.getElementById("FullAddress");
+
+    axios.get("https://provinces.open-api.vn/api/p/").then(res => {
+        res.data.forEach(item => { tinh.options[tinh.options.length] = new Option(item.name, item.code); });
+    });
+
+    tinh.onchange = () => {
+        huyen.disabled = false; huyen.length = 1; xa.length = 1;
+        if (tinh.value !== "") {
+            axios.get(`https://provinces.open-api.vn/api/p/${tinh.value}?depth=2`).then(res => {
+                res.data.districts.forEach(item => { huyen.options[huyen.options.length] = new Option(item.name, item.code); });
+            });
+        }
+        updateAddress();
+    };
+
+    huyen.onchange = () => {
+        xa.disabled = false; xa.length = 1;
+        if (huyen.value !== "") {
+            axios.get(`https://provinces.open-api.vn/api/d/${huyen.value}?depth=2`).then(res => {
+                res.data.wards.forEach(item => { xa.options[xa.options.length] = new Option(item.name, item.code); });
+            });
+        }
+        updateAddress();
+    };
+
+    [tinh, huyen, xa, soNha].forEach(el => {
+        el.addEventListener("change", updateAddress);
+        el.addEventListener("input", updateAddress);
+    });
+
+    function updateAddress() {
+        const t = tinh.selectedOptions[0]?.text || "";
+        const h = huyen.selectedOptions[0]?.text || "";
+        const x = xa.selectedOptions[0]?.text || "";
+        const sn = soNha.value;
+        if (t !== "Chọn Tỉnh" && h !== "Chọn Huyện" && x !== "Chọn Xã" && sn !== "") {
+            fullAddrInput.value = `${sn}, ${x}, ${h}, ${t}`;
+        }
+    }
+
+    document.getElementById("checkoutForm").onsubmit = function () {
+        if (fullAddrInput.value === "") {
+            alert("Vui lòng chọn đầy đủ địa chỉ!");
+            return false;
+        }
+        const btn = document.querySelector(".btn-checkout");
+        btn.innerHTML = 'ĐANG XỬ LÝ...';
+        btn.style.opacity = "0.5";
+    };
+</script>
